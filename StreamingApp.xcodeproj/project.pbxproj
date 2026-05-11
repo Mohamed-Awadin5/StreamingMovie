@@ -35,6 +35,16 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		FF7F68372FA01E36004292F2 /* DesignSystem */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		FF7F683E2FA01E49004292F2 /* Fonts */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Fonts;
+			sourceTree = "<group>";
+		};
 		FF884F9F2F958F5D007F4D13 /* StreamingApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = StreamingApp;
@@ -48,6 +58,11 @@
 		FF884FBF2F958F5F007F4D13 /* StreamingAppUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = StreamingAppUITests;
+			sourceTree = "<group>";
+		};
+		FF9040902FA950AE00F825E8 /* CommonComponents */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CommonComponents;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -86,6 +101,9 @@
 				FF884FB52F958F5F007F4D13 /* StreamingAppTests */,
 				FF884FBF2F958F5F007F4D13 /* StreamingAppUITests */,
 				FF884F9E2F958F5D007F4D13 /* Products */,
+				FF7F68372FA01E36004292F2 /* DesignSystem */,
+				FF7F683E2FA01E49004292F2 /* Fonts */,
+				FF9040902FA950AE00F825E8 /* CommonComponents */,
 			);
 			sourceTree = "<group>";
 		};
@@ -116,7 +134,10 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				FF7F68372FA01E36004292F2 /* DesignSystem */,
+				FF7F683E2FA01E49004292F2 /* Fonts */,
 				FF884F9F2F958F5D007F4D13 /* StreamingApp */,
+				FF9040902FA950AE00F825E8 /* CommonComponents */,
 			);
 			name = StreamingApp;
 			packageProductDependencies = (
